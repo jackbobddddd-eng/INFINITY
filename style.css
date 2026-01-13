@@ -1,0 +1,97 @@
+:root {
+    --poki-purple: #1a0b2e;
+    --shady-lime: #ccff00;
+    --card-bg: #351d5d;
+}
+
+body {
+    background-color: var(--poki-purple);
+    margin: 0;
+    font-family: 'Arial Rounded MT Bold', 'Helvetica', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+.poki-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+}
+
+.logo span { color: var(--shady-lime); }
+
+#gameSearch {
+    background: #2a154d;
+    border: 3px solid #4e3481;
+    border-radius: 50px;
+    padding: 15px 30px;
+    color: white;
+    width: 320px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#gameSearch:focus {
+    border-color: var(--shady-lime);
+    box-shadow: 0 0 15px rgba(204, 255, 0, 0.3);
+}
+
+.poki-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 25px;
+    padding: 20px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    transition: transform 0.2s;
+}
+
+.game-card {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: var(--card-bg);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 8px 0 rgba(0,0,0,0.3);
+    border: 4px solid transparent;
+}
+
+.game-container:hover {
+    transform: translateY(-5px);
+}
+
+.game-container:hover .game-card {
+    border-color: var(--shady-lime);
+    box-shadow: 0 0 20px var(--shady-lime);
+}
+
+.game-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.game-label {
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
